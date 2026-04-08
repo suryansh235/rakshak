@@ -1,0 +1,27 @@
+# FastAPI & Server
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+pydantic==2.9.2
+pydantic-settings==2.5.2
+python-dotenv==1.0.1
+
+# HTTP Client
+httpx==0.27.2
+
+# AI / ML
+scikit-learn==1.5.2
+pandas==2.2.3
+numpy==1.26.4
+joblib==1.4.2
+
+# Firebase
+firebase-admin==6.5.0
+
+# Geolocation
+geopy==2.4.1
+
+# CORS
+python-multipart==0.0.12
+
+# Utilities
+uuid6==2024.7.10
